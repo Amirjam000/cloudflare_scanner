@@ -15,3 +15,6 @@
 1. ریپازیتوری را کلون یا دانلود کنید:
    ```bash
    git clone [https://github.com/YOUR-USERNAME/cloudflare-ip-scanner.git](https://github.com/YOUR-USERNAME/cloudflare-ip-scanner.git)
+
+
+   cd cloudflare-ip-scanner
